@@ -1,0 +1,10 @@
+# HDL simulation outputs
+work/
+work_random/
+work_exhaustive/
+transcript
+vsim.wlf
+*.vvp
+*.vcd
+*.fsdb
+modelsim.ini
